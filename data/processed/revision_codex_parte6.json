@@ -1,0 +1,390 @@
+{
+  "asistente": "Codex (familia GPT-6, versión exacta no indicada)",
+  "tamano_lote": 20,
+  "lecturas": {
+    "titulos": {
+      "huellas_entradas": [
+        "f6bcfea513d7e90a820e2a9d98bb6a56fedaf590153a36d93e789be5be65ba91",
+        "fdde35d5acf7f4c5e783dc7633ac3fbc13adfb0e4e7d2eaa0c6787ce1785c73b"
+      ],
+      "respuestas": [
+        {
+          "id": "R01",
+          "revision": false
+        },
+        {
+          "id": "R02",
+          "revision": false
+        },
+        {
+          "id": "R03",
+          "revision": false
+        },
+        {
+          "id": "R04",
+          "revision": false
+        },
+        {
+          "id": "R05",
+          "revision": false
+        },
+        {
+          "id": "R06",
+          "revision": false
+        },
+        {
+          "id": "R07",
+          "revision": false
+        },
+        {
+          "id": "R08",
+          "revision": false
+        },
+        {
+          "id": "R09",
+          "revision": false
+        },
+        {
+          "id": "R10",
+          "revision": false
+        },
+        {
+          "id": "R11",
+          "revision": true,
+          "cita_a": "Samsung MLT-D103L Toner Cartridge",
+          "cita_b": "Compatible Samsung Black Toner",
+          "motivo": "A presenta el cartucho como Samsung y B lo describe como compatible con Samsung."
+        },
+        {
+          "id": "R12",
+          "revision": false
+        },
+        {
+          "id": "R13",
+          "revision": false
+        },
+        {
+          "id": "R14",
+          "revision": false
+        },
+        {
+          "id": "R15",
+          "revision": false
+        },
+        {
+          "id": "R16",
+          "revision": false
+        },
+        {
+          "id": "R17",
+          "revision": false
+        },
+        {
+          "id": "R18",
+          "revision": true,
+          "cita_a": "Compatible Samsung Black Toner",
+          "cita_b": "Originln toner SAMSUNG MLT-D103L",
+          "motivo": "A ofrece un tóner compatible con Samsung y B presenta el tóner como original de Samsung."
+        },
+        {
+          "id": "R19",
+          "revision": true,
+          "cita_a": "Manfrotto 502AH",
+          "cita_b": "Manfrotto 502HD",
+          "motivo": "Las ofertas indican dos modelos distintos para el cabezal, 502AH y 502HD."
+        },
+        {
+          "id": "R20",
+          "revision": false
+        },
+        {
+          "id": "R21",
+          "revision": false
+        },
+        {
+          "id": "R22",
+          "revision": true,
+          "cita_a": "MP510B",
+          "cita_b": "MP510",
+          "motivo": "Los SSD se identifican con designaciones de modelo distintas, MP510B y MP510."
+        },
+        {
+          "id": "R23",
+          "revision": false
+        },
+        {
+          "id": "R24",
+          "revision": false
+        },
+        {
+          "id": "R25",
+          "revision": true,
+          "cita_a": "MP510 M.2 SSD",
+          "cita_b": "MP510 V2",
+          "motivo": "La primera oferta identifica el SSD MP510 y la segunda especifica la variante MP510 V2."
+        },
+        {
+          "id": "R26",
+          "revision": false
+        },
+        {
+          "id": "R27",
+          "revision": false
+        },
+        {
+          "id": "R28",
+          "revision": false
+        },
+        {
+          "id": "R29",
+          "revision": true,
+          "cita_a": "2TB",
+          "cita_b": "5TB",
+          "motivo": "Las capacidades de almacenamiento indicadas son 2 TB y 5 TB."
+        },
+        {
+          "id": "R30",
+          "revision": false
+        },
+        {
+          "id": "R31",
+          "revision": false
+        },
+        {
+          "id": "R32",
+          "revision": false
+        },
+        {
+          "id": "R33",
+          "revision": false
+        },
+        {
+          "id": "R34",
+          "revision": false
+        },
+        {
+          "id": "R35",
+          "revision": true,
+          "cita_a": "MagSafe Power Adapter",
+          "cita_b": "MagSafe 2",
+          "motivo": "Los adaptadores indican generaciones distintas del conector, MagSafe y MagSafe 2."
+        },
+        {
+          "id": "R36",
+          "revision": false
+        },
+        {
+          "id": "R37",
+          "revision": false
+        },
+        {
+          "id": "R38",
+          "revision": false
+        },
+        {
+          "id": "R39",
+          "revision": false
+        },
+        {
+          "id": "R40",
+          "revision": false
+        }
+      ]
+    },
+    "descripciones": {
+      "huellas_entradas": [
+        "c4dd6ba366fbbaeb8bc301360cc17cc1dc5b3543811c08b20358ec70e9971b48",
+        "6788f526802ea7fff080335736c4f9825c9cf07c48fba630c0ce6e815a852191"
+      ],
+      "respuestas": [
+        {
+          "id": "R01",
+          "revision": false
+        },
+        {
+          "id": "R02",
+          "revision": false
+        },
+        {
+          "id": "R03",
+          "revision": true,
+          "cita_a": "Sensor OS08A20, 1/1.8",
+          "cita_b": "It has a large 1/2",
+          "motivo": "La oferta A indica un sensor de 1/1,8 pulgadas. La oferta B indica uno de 1/2 pulgada y más adelante también menciona 1/1,8 pulgadas, por lo que la medida anunciada requiere revisión."
+        },
+        {
+          "id": "R04",
+          "revision": false
+        },
+        {
+          "id": "R05",
+          "revision": false
+        },
+        {
+          "id": "R06",
+          "revision": false
+        },
+        {
+          "id": "R07",
+          "revision": false
+        },
+        {
+          "id": "R08",
+          "revision": false
+        },
+        {
+          "id": "R09",
+          "revision": false
+        },
+        {
+          "id": "R10",
+          "revision": false
+        },
+        {
+          "id": "R11",
+          "revision": true,
+          "cita_a": "Brand: Samsung",
+          "cita_b": "MLT-D103L Compatible Samsung Black Toner",
+          "motivo": "La oferta A identifica a Samsung como la marca del cartucho. La oferta B anuncia un cartucho compatible con Samsung."
+        },
+        {
+          "id": "R12",
+          "revision": false
+        },
+        {
+          "id": "R13",
+          "revision": false
+        },
+        {
+          "id": "R14",
+          "revision": false
+        },
+        {
+          "id": "R15",
+          "revision": false
+        },
+        {
+          "id": "R16",
+          "revision": false
+        },
+        {
+          "id": "R17",
+          "revision": false
+        },
+        {
+          "id": "R18",
+          "revision": true,
+          "cita_a": "MLT-D103L Compatible Samsung Black Toner",
+          "cita_b": "Originln toner SAMSUNG MLT-D103L",
+          "motivo": "La oferta A anuncia un cartucho compatible. La oferta B anuncia un cartucho original Samsung."
+        },
+        {
+          "id": "R19",
+          "revision": true,
+          "cita_a": "Manfrotto 502AH",
+          "cita_b": "Manfrotto 502HD",
+          "motivo": "Las ofertas identifican el cabezal vendido con códigos de modelo diferentes, 502AH y 502HD."
+        },
+        {
+          "id": "R20",
+          "revision": false
+        },
+        {
+          "id": "R21",
+          "revision": false
+        },
+        {
+          "id": "R22",
+          "revision": true,
+          "cita_a": "Force MP510B",
+          "cita_b": "Force Series MP510 SSD",
+          "motivo": "Los SSD de 480 GB se identifican con modelos distintos. La oferta A indica MP510B y la B indica MP510."
+        },
+        {
+          "id": "R23",
+          "revision": false
+        },
+        {
+          "id": "R24",
+          "revision": false
+        },
+        {
+          "id": "R25",
+          "revision": true,
+          "cita_a": "3480 MBps",
+          "cita_b": "Lecture max : 3000 Mo/s",
+          "motivo": "La velocidad de lectura anunciada es de 3480 MB/s en A y de 3000 MB/s en B."
+        },
+        {
+          "id": "R26",
+          "revision": false
+        },
+        {
+          "id": "R27",
+          "revision": true,
+          "cita_a": "large 1/1.8",
+          "cita_b": "large 1/2",
+          "motivo": "A menciona dos tamaños de sensor, 1/1,8 y 1/2 pulgada. B indica 1/2 pulgada. Conviene verificar cuál es el tamaño del sensor de A."
+        },
+        {
+          "id": "R28",
+          "revision": false
+        },
+        {
+          "id": "R29",
+          "revision": true,
+          "cita_a": "Lacie 2TB",
+          "cita_b": "Lacie 5TB",
+          "motivo": "La capacidad de almacenamiento es de 2 TB en A y de 5 TB en B."
+        },
+        {
+          "id": "R30",
+          "revision": false
+        },
+        {
+          "id": "R31",
+          "revision": false
+        },
+        {
+          "id": "R32",
+          "revision": false
+        },
+        {
+          "id": "R33",
+          "revision": false
+        },
+        {
+          "id": "R34",
+          "revision": false
+        },
+        {
+          "id": "R35",
+          "revision": true,
+          "cita_a": "60W MagSafe Power Adapter",
+          "cita_b": "MagSafe 2 60W Power Adapter",
+          "motivo": "Los adaptadores tienen la misma potencia, pero A indica MagSafe y B indica MagSafe 2, con una generación de conector diferente."
+        },
+        {
+          "id": "R36",
+          "revision": false
+        },
+        {
+          "id": "R37",
+          "revision": false
+        },
+        {
+          "id": "R38",
+          "revision": false
+        },
+        {
+          "id": "R39",
+          "revision": false
+        },
+        {
+          "id": "R40",
+          "revision": false
+        }
+      ]
+    }
+  }
+}

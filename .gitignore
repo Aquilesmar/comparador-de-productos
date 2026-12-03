@@ -1,0 +1,8 @@
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/revision_codex_parte6.json
+__pycache__/
+.ipynb_checkpoints/
+.venv/
