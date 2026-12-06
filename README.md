@@ -1,12 +1,14 @@
 # Comparador de productos entre tiendas
 
-Proyecto de *entity resolution* con el benchmark público WDC Products. El objetivo es identificar cuándo dos tiendas ofrecen el mismo producto aunque lo describan de formas distintas.
+Dos tiendas anuncian un SSD Faro N4. Una ofrece la versión de 1 TB y la otra, la de 500 GB. Si las trato como equivalentes, puedo terminar recomendando el disco de menor capacidad solo porque cuesta menos.
 
-## ¿Cuándo dos ofertas corresponden al mismo producto?
+Usé pares de ofertas etiquetadas de WDC Products para probar cuándo podía aceptar una coincidencia y cuándo me convenía revisar el par. Es un problema de resolución de entidades (*entity resolution*).
 
-Antes de comparar precios entre dos tiendas, necesito saber si las dos ofertas son del mismo artículo. Una tienda puede escribir el nombre completo de un disco y otra puede abreviarlo, cambiar el orden de las palabras o expresar la capacidad en otra unidad. También puede pasar lo contrario. Dos títulos son casi idénticos y la única diferencia, un «500» en lugar de un «1.000», alcanza para que la comparación de precios sea engañosa.
+## Qué encontré
 
-Quería comparar esas ofertas y poder dejar en revisión las que tuvieran algún detalle dudoso.
+En validación, la regla con revisión acertó en 87 de los 95 pares que aceptó. Fijé el corte allí y, en la prueba en la que todos los productos eran nuevos para el modelo, acerté en 70 de 123 aceptaciones (56,91 %). Mi meta era acertar al menos 99 de cada 100 aceptaciones. El resultado me llevó a investigar qué confundía al comparador con productos que veía por primera vez.
+
+Para ver cómo elegí la regla y qué pasó al probarla, empezá por la parte 4 (notebooks/04_aceptacion_y_prueba.ipynb).
 
 ## Tres ejemplos
 
@@ -22,7 +24,7 @@ Estos pares son inventados para explicar el problema. Supongo que cada oferta co
 
 Mi primera versión va a recibir dos ofertas candidatas. Para cada par quiero obtener una decisión —mismo producto, productos distintos o requiere revisión— y poder identificar qué detalle hizo difícil el caso. El alcance inicial es comparar pares ya seleccionados. Buscar posibles coincidencias en un catálogo entero sería una etapa posterior.
 
-Trabajo con los pares etiquetados de WDC Products. En los casos que el asistente propone revisar, me interesa poder leer los fragmentos de ambas ofertas que respaldan el aviso.
+Cuando el asistente propone revisar un par, me interesa poder leer los fragmentos de ambas ofertas que respaldan el aviso.
 
 ## Cómo voy a saber si funciona
 
@@ -38,7 +40,7 @@ Pasé a una regresión logística. Sumar «marca» al texto aportó poco en vali
 
 Vi que variantes distintas podían compartir el código. Probé usar las señales de variante como un segundo filtro y como entradas de otra versión del modelo. Con las señales dentro del modelo, la precisión promedio subió a 63,76 % y ambas versiones acertaron 87 de sus primeros 100 pares. Con la regla de revisión, aparté cinco errores del grupo de 100 y quedaron 87 aciertos entre 95 aceptados.
 
-Para saber cuánto aportaba la regla, comparé tres opciones con 95 aceptaciones cada una. En validación, el modelo anterior con revisión acertó 87 pares. Aceptando por puntaje, acerté 82 con el modelo anterior y 83 con el modelo que incorporó las variantes. Elegí la opción con revisión y fijé su corte. En las pruebas con 0 %, 50 % y 100 % de productos nuevos, la precisión fue de 78,89 %, 63,97 % y 56,91 %, respectivamente. La cobertura estuvo entre 2,00 % y 3,02 %.
+Para saber cuánto aportaba la regla, comparé tres opciones con 95 aceptaciones cada una. En validación, el modelo anterior con revisión acertó 87 pares. Aceptando por puntaje, acerté 82 con el modelo anterior y 83 con el modelo que incorporó las variantes. Elegí la opción con revisión y fijé su corte. En prueba, pasé de 78,89 % de precisión con productos conocidos a 63,97 % cuando la mitad de los productos eran nuevos, y la precisión siguió cayendo en la última prueba. La cobertura estuvo entre 2,00 % y 3,02 %.
 
 Eso me llevó a revisar dónde quedaron los errores. En la prueba con todos los productos nuevos, 430 de las 500 coincidencias quedaron por debajo del corte y 53 pares de productos distintos se aceptaron. En 39 de esos 53 errores había descripciones en las dos ofertas. Me pregunté si ese texto podía aportar motivos para revisar un par.
 
